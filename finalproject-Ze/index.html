@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Qiuyang Ze’s web design portfolio at NYU, featuring Qiuyang’s Study Group, Beyond the Gate and Matcha 101.">
+    <title>Qiuyang Ze — Web Design Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="pages.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body id="top">
+    <header>
+        <a class="monogram" href="#top" aria-label="Qiuyang Ze, back to top">QZ<span>.</span></a>
+        <nav aria-label="Main">
+            <a href="#work">Work</a>
+            <a href="#skills">Skills</a>
+            <button id="theme" type="button" aria-label="Dark mode" aria-pressed="false">
+                <svg class="moon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M21 14a9 9 0 0 1-11-11A9.2 9.2 0 1 0 21 14Z"/>
+                </svg>
+                <svg class="sun" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="4"/>
+                    <path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro" aria-labelledby="name">
+            <div>
+                <p class="label">Web design portfolio</p>
+                <h1 id="name">Qiuyang <em>Ze</em></h1>
+                <p class="bio">I built this portfolio for my web design final this semester. Open any of the three projects below to see what I made and what I learned along the way. If you’re a beginner like me, I hope you find an idea to try on your own site.</p>
+                <a class="resume" href="Qiuyang-Ze-Resume.pdf" download>
+                    Download résumé
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 2v13m-5-5 5 5 5-5M3 16v5h18v-5"/>
+                    </svg>
+                </a>
+            </div>
+
+            <!-- Repeated ellipses draw a curve inspired by my math studies. -->
+            <button type="button" id="motion" aria-label="Pause geometric animation">
+                <svg class="orbit" viewBox="0 0 440 270" aria-hidden="true">
+                    <g id="curves" transform="translate(217 135) rotate(-20)" fill="none"
+                       stroke="currentColor" stroke-width="1.05"></g>
+                    <path id="spark" d="M0 -23 Q2 -2 19 0 Q2 2 0 23 Q-2 2 -19 0 Q-2 -2 0 -23" transform="translate(86 54)"/>
+                    <use href="#spark" transform="translate(313 176) scale(.65)"/>
+                    <use href="#spark" transform="translate(356 164) scale(.35)"/>
+                </svg>
+                <span aria-hidden="true"></span>
+            </button>
+        </section>
+
+        <section id="work" aria-labelledby="work-title">
+            <div class="work-heading">
+                <h2 id="work-title">Selected work <sup>(03)</sup></h2>
+                <div class="views" role="group" aria-label="Project layout">
+                    <button type="button" aria-label="Grid view" title="Grid view" aria-pressed="true" id="grid">
+                        <svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor">
+                            <rect x="1" y="1" width="7.5" height="7.5" rx="1"/>
+                            <rect x="11.5" y="1" width="7.5" height="7.5" rx="1"/>
+                            <rect x="1" y="11.5" width="7.5" height="7.5" rx="1"/>
+                            <rect x="11.5" y="11.5" width="7.5" height="7.5" rx="1"/>
+                        </svg>
+                    </button>
+                    <button type="button" aria-label="List view" title="List view" aria-pressed="false" id="list">
+                        <svg viewBox="0 0 20 20" aria-hidden="true" stroke="currentColor" stroke-width="2">
+                            <path d="M1 4h3m2 0h13M1 10h3m2 0h13M1 16h3m2 0h13"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="projects">
+                <article>
+                    <a aria-label="View Qiuyang’s Study Group screenshots" href="images/screens/study-index.png" data-project="study" aria-haspopup="dialog">
+                        <div class="cover study">
+                            <img src="images/usagilay.png" alt="">
+                        </div>
+                        <h3>Qiuyang’s Study Group<svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17 17 3M3 3h14v14"/></svg></h3>
+                        <p>A three-page site where classmates can get to know me, check my weekly schedule and request a study session.</p>
+                        <ul class="skills">
+                            <li>HTML</li><li>CSS</li><li>Flexbox</li><li>Tables</li><li>Forms</li>
+                        </ul>
+                    </a>
+                </article>
+
+                <article>
+                    <a aria-label="View Beyond the Gate screenshots" href="images/screens/gate-index.png" data-project="gate" aria-haspopup="dialog">
+                        <div class="cover">
+                            <img src="images/gate.png" alt="">
+                        </div>
+                        <h3>Beyond the Gate<svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17 17 3M3 3h14v14"/></svg></h3>
+                        <p>A Baldur’s Gate 3 fan guide with story highlights, classes, races and an interactive dice roll.</p>
+                        <ul class="skills">
+                            <li>CSS Grid</li><li>jQuery</li><li>Media queries</li>
+                        </ul>
+                    </a>
+                </article>
+
+                <article>
+                    <a aria-label="View Matcha 101 screenshots" href="images/screens/matcha-index.png" data-project="matcha" aria-haspopup="dialog">
+                        <div class="cover">
+                            <img src="images/bowl.jpg" alt="">
+                        </div>
+                        <h3>Matcha 101<svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17 17 3M3 3h14v14"/></svg></h3>
+                        <p>A beginner’s guide to matcha with a tour of traditional tools, a step-by-step recipe, a quiz and an order form.</p>
+                        <ul class="skills">
+                            <li>HTML</li><li>CSS</li><li>Bootstrap</li>
+                        </ul>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <section class="profile" id="skills" aria-labelledby="skills-title">
+            <h2 id="skills-title">Technical skills</h2>
+            <dl>
+                <div>
+                    <dt>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/>
+                        </svg>
+                        HTML
+                    </dt>
+                    <dd>Table cells that span columns, form labels, input types and placeholder hints</dd>
+                </div>
+                <div>
+                    <dt>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="2" y="3" width="20" height="18" rx="2"/>
+                            <path d="M2 9h20M10 9v12"/>
+                        </svg>
+                        CSS
+                    </dt>
+                    <dd>Flexbox ratios, fixed and flexible Grid columns, selector specificity and media queries</dd>
+                </div>
+                <div>
+                    <dt>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M6 6l5 15 2-7 8-2Zm7 8 6 6M2 2l1 1M8 1v2M1 8h2"/>
+                        </svg>
+                        JavaScript
+                    </dt>
+                    <dd>Generating whole numbers with <code>Math.random()</code> and <code>Math.floor()</code>, then checking a score with <code>if…else</code></dd>
+                </div>
+                <div>
+                    <dt>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m12 2 10 5-10 5L2 7Zm-10 10 10 5 10-5M2 17l10 5 10-5"/>
+                        </svg>
+                        jQuery
+                    </dt>
+                    <dd>Handling clicks with <code>.click()</code>, hiding an overlay with <code>.hide()</code> and updating text and color with <code>.html()</code> and <code>.css()</code></dd>
+                </div>
+                <div>
+                    <dt>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="2" y="3" width="20" height="18" rx="4"/>
+                            <path d="M9 7h4a2.5 2.5 0 0 1 0 5H9zm0 5h5a2.5 2.5 0 0 1 0 5H9z"/>
+                        </svg>
+                        Bootstrap
+                    </dt>
+                    <dd>Targeting carousel slides with buttons, tracking sections with ScrollSpy, revealing answers in popovers and showing form validation feedback</dd>
+                </div>
+            </dl>
+        </section>
+    </main>
+
+    <footer>
+        <span>Qiuyang Ze</span>
+        <div class="socials">
+            <a href="https://www.linkedin.com/in/qiuyang-ze-107447322/">
+                <img src="images/linkedin.png" alt="">LinkedIn
+            </a>
+            <a href="https://www.instagram.com/ze_qiuyang/">
+                <img src="images/instagram.png" alt="">Instagram
+            </a>
+            <a href="https://steamcommunity.com/profiles/76561199038403300/">
+                <img src="images/steam.png" alt="">Steam
+            </a>
+        </div>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+
+    <dialog aria-labelledby="project-title">
+        <div class="dialog-heading">
+            <h2 id="project-title"></h2>
+            <form method="dialog">
+                <button aria-label="Close gallery" autofocus>×</button>
+            </form>
+        </div>
+        <div class="controls">
+            <div id="page-links" role="group" aria-label="Project pages"></div>
+            <div class="stepper">
+                <button type="button" id="previous" aria-label="Previous screenshot">←</button>
+                <span id="caption" aria-live="polite"></span>
+                <button type="button" id="next" aria-label="Next screenshot">→</button>
+            </div>
+        </div>
+        <div class="walkthrough">
+            <div class="preview">
+                <a id="full-size" href="images/screens/study-index.png" target="_blank" rel="noopener"
+                   title="Open full-size screenshot in a new tab">
+                    <img id="screenshot" src="images/screens/study-index.png" alt="" loading="lazy">
+                    <svg id="pointer" viewBox="0 0 66 30" aria-hidden="true">
+                        <path d="M4 15 H62 M16 3 L4 15 L16 27" stroke="white" stroke-width="8"/>
+                        <path d="M4 15 H62 M16 3 L4 15 L16 27" stroke="#da4017" stroke-width="4"/>
+                    </svg>
+                </a>
+                <div id="examples" role="group" aria-label="Code examples for this page"></div>
+            </div>
+            <div class="explanation" aria-live="polite">
+                <h3 id="page-title"></h3>
+                <p id="detail"></p>
+                <div class="example">
+                    <div id="source"></div>
+                    <pre><code></code></pre>
+                </div>
+                <p id="note"></p>
+            </div>
+        </div>
+    </dialog>
+</body>
+</html>
