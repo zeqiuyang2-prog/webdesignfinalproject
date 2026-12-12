@@ -203,18 +203,3 @@ thank you i believe this work is all done. please prepare all the md files as i 
 
 **Outcome** — Completed the README and updated the workflow, checklist and prompt log. Packaged the full portfolio source, images, résumé and four Markdown files together. Prepared a separate site archive without the private documentation.
 
-## 11. Download instructions
-
-```text
-how to downlaod?
-```
-
-**Outcome** — Verified the complete ZIP and provided download and extraction steps for Windows.
-
-## 12. Alternate download
-
-```text
-still not working
-```
-
-**Outcome** — Added a separate download route on the private preview for the complete ZIP. The portfolio source is unchanged.
